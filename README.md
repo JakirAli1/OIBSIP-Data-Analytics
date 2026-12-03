@@ -117,3 +117,36 @@ Bansal Institute of Research and Technology, Bhopal
 - Retail_Sales_EDA.ipynb – Complete Exploratory Data Analysis
 - retail_sales_cleaned.csv – Cleaned and analysis-ready dataset
 - README.md – Project documentation
+
+
+## 📊 EDA Visualization Gallery
+
+### 1. Monthly Sales Analysis
+![Monthly Sales](monthly_sales.png)
+
+### 2. Quarterly Sales Analysis
+![Quarterly Sales](quarterly_sales.png)
+
+### 3. Customer Distribution by Age Group
+![Customer Distribution](customer_distribution_age.png)
+
+### 4. Revenue by Age Group
+![Revenue by Age Group](revenue_by_age_group.png)
+
+### 5. Gender Distribution
+![Gender Distribution](gender_distribution.png)
+
+### 6. Revenue by Gender
+![Revenue by Gender](revenue_by_gender.png)
+
+### 7. Correlation Heatmap
+![Correlation Heatmap](correlation_heatmap.png)
+
+### 8. Daily Sales Trend
+![Daily Sales Trend](daily_sales_trend.png)
+
+### 9. Revenue by Product Category
+![Revenue by Category](revenue_by_category.png)
+
+### 10. Quantity Sold by Product Category
+![Quantity by Category](quantity_by_category.png)
